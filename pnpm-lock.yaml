@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       lucide-static:
-        specifier: ^1.73.0
-        version: 1.73.0
+        specifier: ^1.89.0
+        version: 1.89.0
 
 packages:
 
-  lucide-static@1.73.0:
-    resolution: {integrity: sha512-/FfzdRThAPnDVMk643pzENqYUnxudEON/fyOdh31ZiPiw/seE9VoYeIJPRDTCLDNtnF+5pK6CNwf6IkQMfrJ5w==}
+  lucide-static@1.89.0:
+    resolution: {integrity: sha512-bYYyGCTr49WMpv920sv8hs1YyQquQBi5gnNMfozJXJaSl4N2K7Qa0VYgOYXgar2rqZuIVy3vwB+JY7hXSOXmqw==}
 
 snapshots:
 
-  lucide-static@1.73.0: {}
+  lucide-static@1.89.0: {}
